@@ -1,16 +1,19 @@
-## Hi there 👋
+Hi, I am Abhishek Gupta!
+About Me
+BCA Cyber Security Student at K.R. Mangalam University, Gurugram (Batch 2024–27)
+Currently learning: Linux shell scripting, Git/GitHub workflows, and Python
+Interested in: Cybersecurity
+Technical Skills
+Category	Technologies
+Languages	Python (Beginner), Bash / Shell Scripting
+Tools	Git, GitHub, VS Code, Linux Terminal, Postman
+Concepts	File Systems, Process Management, REST APIs, Markdown
+Featured Projects
+https://github.com/abhishekgupta668/Portfolio
+Git workflows, API interaction, and Markdown documentation
 
-<!--
-**abhishekgupta668/abhishekgupta668** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Currently Working On
+Semester 1 lab projects and building daily problem-solving habits
+Connect With Me
+LinkedIn : https://www.linkedin.com/in/abhishek-gupta-34a99b290
+Email : 2601660011@krmu.edu.in
